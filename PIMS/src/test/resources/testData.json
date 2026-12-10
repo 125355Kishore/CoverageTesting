@@ -1,0 +1,9 @@
+{
+    "application": {
+        "url": "https://example.invalid/PolicyCenter.do"
+    },
+    "login": {
+        "username": "REPLACE_WITH_USERNAME",
+        "password": "REPLACE_WITH_PASSWORD"
+    }
+}
