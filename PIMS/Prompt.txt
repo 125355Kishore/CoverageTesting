@@ -1,0 +1,1 @@
+Prompt for Automation Code Generation --> Refer the attached user story and copilot-instructions.md file and create feature file, step definition and page class for the same. Create automation code using Java & selenium. Don't tweak any existing code.
