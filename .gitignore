@@ -1,0 +1,5 @@
+PIMS/target/
+PIMS/test-output/
+
+**/.runtime/
+**/java-upgrade/20*/
