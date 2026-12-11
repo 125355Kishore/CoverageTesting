@@ -3,6 +3,7 @@ package pageObject;
 import java.time.Duration;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -50,11 +51,11 @@ public class TestCoverageAnalyserPage {
     }
 
     public void clearFeatureFilesPath() {
-        wait.until(ExpectedConditions.visibilityOfElementLocated(featurePathField)).clear();
+        clearField(wait.until(ExpectedConditions.visibilityOfElementLocated(featurePathField)));
     }
 
     public void clearRequirement() {
-        wait.until(ExpectedConditions.visibilityOfElementLocated(requirementField)).clear();
+        clearField(wait.until(ExpectedConditions.visibilityOfElementLocated(requirementField)));
     }
 
     public String getFeatureFilesPath() {
@@ -104,6 +105,12 @@ public class TestCoverageAnalyserPage {
 
     private By resultsTab(String tabName) {
         return By.xpath("//button[contains(normalize-space(.), '" + tabName + "')]");
+    }
+
+    private void clearField(WebElement field) {
+        field.click();
+        field.sendKeys(Keys.chord(Keys.CONTROL, "a"));
+        field.sendKeys(Keys.BACK_SPACE);
     }
 
     private void replaceText(WebElement field, String value) {
